@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#6B0F1A">
+  <title>Astha &amp; Neel · We are inviting you!</title>
+  <meta name="description" content="Astha & Neel are getting married. 15–16 January 2027, Ahmedabad.">
+  <meta property="og:title" content="Astha & Neel · We are inviting you!">
+  <meta property="og:description" content="First wedding in our group. Finally, we dance. 15–16 January 2027, Ahmedabad.">
+  <meta property="og:image" content="https://asthasoni22.github.io/wedding-invite/images/couple.jpg">
+  <meta property="og:url" content="https://asthasoni22.github.io/wedding-invite/">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Toran: marigold strands and mango leaves -->
+  <div class="toran" aria-hidden="true">
+    <svg width="100%" height="64" preserveAspectRatio="none">
+      <defs>
+        <pattern id="toranTile" width="80" height="64" patternUnits="userSpaceOnUse">
+          <path d="M0 5 Q20 10 40 5 T80 5" fill="none" stroke="#D4A017" stroke-width="3"/>
+          <g>
+            <path d="M20 7 C11 22 13 40 20 52 C27 40 29 22 20 7Z" fill="#0F6B4F"/>
+            <path d="M20 10 L20 48" stroke="#5FA77F" stroke-width="1"/>
+          </g>
+          <g>
+            <path d="M60 7 C51 22 53 40 60 52 C67 40 69 22 60 7Z" fill="#0F6B4F"/>
+            <path d="M60 10 L60 48" stroke="#5FA77F" stroke-width="1"/>
+          </g>
+          <line x1="40" y1="5" x2="40" y2="54" stroke="#D4A017" stroke-width="1.2"/>
+          <circle cx="40" cy="15" r="6.5" fill="#F28C28"/><circle cx="40" cy="15" r="3" fill="#D9620B"/>
+          <circle cx="40" cy="29" r="6.5" fill="#FFB020"/><circle cx="40" cy="29" r="3" fill="#E8890C"/>
+          <circle cx="40" cy="43" r="6.5" fill="#F28C28"/><circle cx="40" cy="43" r="3" fill="#D9620B"/>
+          <path d="M37 52 L43 52 L40 61Z" fill="#D4A017"/>
+          <circle cx="0" cy="6" r="4" fill="#B3122E"/><circle cx="80" cy="6" r="4" fill="#B3122E"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="64" fill="url(#toranTile)"/>
+    </svg>
+  </div>
+
+  <div id="petals" class="petals" aria-hidden="true"></div>
+
+  <div class="music" id="music" hidden>
+    <button type="button" class="music-btn" id="musicToggle" aria-pressed="false" aria-label="Play music">
+      <span class="music-icon" aria-hidden="true">♪</span>
+    </button>
+    <span class="music-title" id="musicTitle" aria-live="polite"></span>
+    <button type="button" class="music-btn music-next" id="musicNext" aria-label="Next song">
+      <span aria-hidden="true">⏭</span>
+    </button>
+  </div>
+
+  <nav class="nav" aria-label="Sections">
+    <a href="#top" class="brand">A<span>&amp;</span>N</a>
+    <div class="nav-links" id="navLinks"></div>
+  </nav>
+
+  <main id="main">
+    <!-- 1. HERO -->
+    <header id="top" class="hero">
+      <div class="mandala" id="mandala" aria-hidden="true"></div>
+      <p class="eyebrow">Shree Ganeshay Namah</p>
+      <h1 class="hero-title">We are inviting you!</h1>
+      <p class="names"><span id="nameOne">Astha</span> <span class="amp">&amp;</span> <span id="nameTwo">Neel</span></p>
+      <p class="hero-date">15–16 January 2027 · Ahmedabad</p>
+
+      <figure class="hero-photo arch">
+        <img id="heroPhoto" alt="Astha and Neel" width="600" height="750">
+      </figure>
+
+      <div class="greeting" id="greeting" aria-live="polite"></div>
+
+      <form id="codeForm" class="code-form" hidden>
+        <label for="codeInput">Enter your invite code</label>
+        <div class="code-row">
+          <input id="codeInput" name="g" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="e.g. riya" required>
+          <button class="btn" type="submit">Open</button>
+        </div>
+        <p class="code-error" id="codeError" role="alert"></p>
+      </form>
+
+      <div class="countdown" id="countdown" aria-label="Countdown">
+        <p class="countdown-label" id="countdownLabel">Counting down to the big day: Sat 16 Jan 2027</p>
+        <div class="countdown-grid">
+          <div><span id="cdD">--</span><small>days</small></div>
+          <div><span id="cdH">--</span><small>hours</small></div>
+          <div><span id="cdM">--</span><small>mins</small></div>
+          <div><span id="cdS">--</span><small>secs</small></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="bandhani" aria-hidden="true"></div>
+
+    <!-- 3. EVENTS -->
+    <section id="events" class="section section--tint" hidden>
+      <p class="kicker">Mark your calendar</p>
+      <h2>Your events</h2>
+      <p class="lead" id="eventsLead">Here's everything you're invited to.</p>
+      <div class="event-list" id="eventCards"></div>
+    </section>
+
+    <!-- 4. SANGEET -->
+    <section id="sangeet" class="sangeet" hidden>
+      <div class="sangeet-inner">
+        <p class="sangeet-kicker">Fri 15 Jan · One night only</p>
+        <h2 class="sangeet-title">Dhol. Drop. <span>Repeat.</span></h2>
+        <p class="sangeet-sub">First wedding in our group.<br><strong>Finally, we dance.</strong></p>
+        <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="sangeet-hype">Years of "let's make a plan" messages from Astha in the group chat. This time, she actually made one, and it's a banger. Join us on our Sangeet night. Garba till your feet file a complaint, then the DJ takes it from there. No sitting out. No early exits. No excuses.</p>
+        <form class="song-form" id="songForm">
+          <label for="songInput">Request a song for the DJ</label>
+          <div class="code-row">
+            <input id="songInput" maxlength="140" placeholder="The one that gets you on the floor" required>
+            <button class="btn btn-neon" type="submit">Request</button>
+          </div>
+          <p class="song-status" id="songStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 5. GALLERY -->
+    <section id="gallery" class="section">
+      <p class="kicker">Swipe through</p>
+      <h2>Gallery</h2>
+      <div class="tabs" role="tablist" aria-label="Gallery albums">
+        <button role="tab" aria-selected="true" data-album="us" id="tab-us">Us</button>
+        <button role="tab" aria-selected="false" data-album="gang" id="tab-gang">The Gang</button>
+      </div>
+      <div class="carousel">
+        <div class="carousel-track" id="galleryTrack" tabindex="0" aria-label="Photos"></div>
+        <div class="carousel-controls">
+          <button class="round" id="galPrev" aria-label="Previous photo">‹</button>
+          <span id="galCount" aria-live="polite">1 / 1</span>
+          <button class="round" id="galNext" aria-label="Next photo">›</button>
+        </div>
+      </div>
+      <p class="gallery-note" id="galNote" hidden></p>
+    </section>
+
+    <div class="bandhani" aria-hidden="true"></div>
+
+    <!-- 6. MESSAGE WALL -->
+    <section id="wall" class="section section--tint">
+      <p class="kicker">The wall</p>
+      <h2>Leave us a note</h2>
+      <p class="lead">Blessings, advice, roasts, inside jokes. Everything posted here shows up on the wall for everyone.</p>
+      <form class="wall-form" id="wallForm" hidden>
+        <div class="field" id="wallNameField" hidden>
+          <label for="wallName">Your name</label>
+          <input id="wallName" maxlength="120" autocomplete="name">
+        </div>
+        <label for="wallMsg">Your message for Astha &amp; Neel</label>
+        <textarea id="wallMsg" rows="3" maxlength="400" placeholder="Say something they'll remember…" required></textarea>
+        <div class="wall-form-foot">
+          <span class="opt" id="wallFrom"></span>
+          <button class="btn" type="submit">Post to the wall</button>
+        </div>
+        <p class="song-status" id="wallStatus" role="status"></p>
+      </form>
+      <div class="quote-wall" id="quoteWall" aria-live="polite"></div>
+    </section>
+
+    <!-- 8. RSVP -->
+    <section id="rsvp" class="section section--rsvp" hidden>
+      <p class="kicker" id="rsvpBy">Kindly reply</p>
+      <h2>RSVP</h2>
+      <form id="rsvpForm" class="rsvp-form" novalidate>
+        <div class="field">
+          <label for="rName">Your name</label>
+          <input id="rName" name="name" autocomplete="name" required>
+        </div>
+        <fieldset class="attend" id="rComing">
+          <legend>Are you coming?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="coming" value="yes" required><span>Yes, count me in!</span></label>
+            <label class="choice"><input type="radio" name="coming" value="no"><span>Sadly, no</span></label>
+          </div>
+        </fieldset>
+        <div id="rPlusWrap" hidden>
+          <fieldset class="attend" id="rPlus">
+            <legend>Bringing a plus one?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="plusone" value="yes"><span>Yes, +1</span></label>
+              <label class="choice"><input type="radio" name="plusone" value="no"><span>Just me</span></label>
+            </div>
+          </fieldset>
+          <div class="field" id="rPlusNameField" hidden>
+            <label for="rPlusName">Your plus one's name</label>
+            <input id="rPlusName" name="plusOneName" maxlength="120" autocomplete="off">
+          </div>
+        </div>
+        <p class="form-error" id="rError" role="alert"></p>
+        <button class="btn btn-big" type="submit" id="rSubmit">Send RSVP</button>
+      </form>
+      <div class="thanks" id="rThanks" hidden tabindex="-1">
+        <div class="thanks-mark" aria-hidden="true">✿</div>
+        <h3 id="rThanksTitle">Thank you!</h3>
+        <p id="rThanksBody"></p>
+        <button class="btn btn-ghost" type="button" id="rAgain">Change my answer</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER -->
+  <footer class="footer">
+    <div class="bandhani" aria-hidden="true"></div>
+    <p class="blessing">With the blessings of our families</p>
+    <p class="footer-names">Astha <span>&amp;</span> Neel</p>
+    <p class="footer-thanks">Thank you for being part of our story, and for the group chat that got us here.</p>
+    <p class="footer-small">15–16 January 2027 · Ahmedabad</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
